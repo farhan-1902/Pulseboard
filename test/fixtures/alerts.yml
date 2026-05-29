@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  device: one
+  metric_type: MyString
+  value: 1.5
+  threshold: 1.5
+  triggered_at: 2026-05-29 14:53:07
+
+two:
+  device: two
+  metric_type: MyString
+  value: 1.5
+  threshold: 1.5
+  triggered_at: 2026-05-29 14:53:07

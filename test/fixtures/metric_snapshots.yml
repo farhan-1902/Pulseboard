@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  device: one
+  cpu_percent: 1.5
+  memory_percent: 1.5
+  disk_percent: 1.5
+  recorded_at: 2026-05-29 14:52:58
+
+two:
+  device: two
+  cpu_percent: 1.5
+  memory_percent: 1.5
+  disk_percent: 1.5
+  recorded_at: 2026-05-29 14:52:58

@@ -1,0 +1,17 @@
+<%= turbo_frame_tag dom_id(device) do %>
+  <%= link_to device_path(device), class: "device-card", data: { turbo_frame: "_top" } do %>
+    <h3><%= device.name %></h3>
+    <p><%= device.hostname %></p>
+    <span class="badge <%= device.current_status %>">
+      <%= device.current_status.upcase %>
+    </span>
+    <% latest = device.metric_snapshots.order(recorded_at: :desc).first %>
+    <% if latest %>
+      <div style="margin-top:12px; font-size:13px; color:#94a3b8">
+        <span>CPU: <%= latest.cpu_percent.round(1) %>%</span>
+        <span style="margin-left:12px">MEM: <%= latest.memory_percent.round(1) %>%</span>
+        <span style="margin-left:12px">DISK: <%= latest.disk_percent.round(1) %>%</span>
+      </div>
+    <% end %>
+  <% end %>
+<% end %>

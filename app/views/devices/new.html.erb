@@ -1,0 +1,13 @@
+<h1>Register New Device</h1>
+
+<%= form_with model: @device, local: true, style: "max-width:480px" do |f| %>
+  <div class="form-group">
+    <%= f.label :name, "Device Name" %>
+    <%= f.text_field :name, placeholder: "e.g. Production Server 1" %>
+  </div>
+  <div class="form-group">
+    <%= f.label :hostname, "Hostname" %>
+    <%= f.text_field :hostname, placeholder: "e.g. prod-server-01.internal" %>
+  </div>
+  <%= f.submit "Register Device", class: "btn" %>
+<% end %>

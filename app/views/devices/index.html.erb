@@ -1,0 +1,14 @@
+<%= turbo_stream_from "devices" %>
+
+<h1>Monitored Devices</h1>
+<p style="color:#94a3b8"><%= @devices.count %> device(s) registered</p>
+
+<div class="device-grid" id="devices-grid">
+  <% @devices.each do |device| %>
+    <%= render "device", device: device %>
+  <% end %>
+</div>
+
+<% if @devices.empty? %>
+  <p style="color:#94a3b8; margin-top:40px">No devices yet. Register one to get started.</p>
+<% end %>
